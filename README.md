@@ -2,7 +2,7 @@
 
 《驿路心程》参赛作品的二进制发布仓库。这里提供评审和试玩使用的游戏构建，以及用于核对下载文件的 SHA-256 校验值。
 
-请从 [Releases](../../releases/latest) 选择平台下载。
+请从 [Releases](https://github.com/ifloppy/yiluxincheng-releases/releases/latest) 选择平台下载。
 
 | 平台 | 安装或启动方式 |
 | --- | --- |
